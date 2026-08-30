@@ -1,0 +1,47 @@
+{
+  "_README": "Edit this file to control the published Family Tree, then re-upload all files to your host to apply changes for every visitor. Do not rename keys.",
+  "password_hash_note": "SHA-256 of the admin password. To change it, log in as admin, use Change Password, then Download config.json and re-upload.",
+  "password_hash": "d9a96f88da10af3cc482f2691a2b39aa3f84464b432adc36579a4e28db107ef9",
+  "presented_by_note": "Main presenter line on the welcome screen and printed PDFs. For a line break, type \\n (backslash-n) inside the text.",
+  "presented_by": "Yathavan Pathmanathan (Canada) & Raj Aravinthan (Australia)",
+  "credits_note": "Text shown on the welcome screen directly under the presenter line. Use it to credit contributors. For a line break, type \\n (backslash-n).",
+  "credits": "Credits: Rasalingam Vaithilingam (Australia), Yathavan Pathmanathan (Canada), Raghavan Eswaralingam (Canada), Aravinthan Rasalingam, Yasotharan Gnanalingam (New Zealand), Vaishnavi Koneswaran (Australia) and growing...",
+  "branch_default_note": "Person that Branch View opens to by default. Use the person id from data.csv (e.g. p417). An exact, unique person name also works. Leave blank to open with the search box.",
+  "branch_default": "",
+  "privacy_mode_note": "When true, non-admin visitors see anyone not marked deceased as 'Living' only -- DOB, location, photo and notes are hidden. Recommended true for any commercial/public deployment.",
+  "privacy_mode": true,
+  "countries_note": "Countries offered in the Add/Edit Person dropdown and legend. Flags are computed automatically from the 2-letter ISO code -- add a country here without any code changes. XX and EE are always available as custom (non-ISO) symbols.",
+  "countries": [
+    {"code":"LK","label":"Sri Lanka","color":"#1a6b1a","bg":"#e8f5e8"},
+    {"code":"GB","label":"United Kingdom","color":"#002366","bg":"#e8eef8"},
+    {"code":"AU","label":"Australia / NZ","color":"#00008b","bg":"#eeeeff"},
+    {"code":"CA","label":"Canada / US","color":"#c8102e","bg":"#fdecea"},
+    {"code":"IN","label":"India","color":"#ff6600","bg":"#fff3e0"},
+    {"code":"DE","label":"Germany / EU / Norway","color":"#333","bg":"#f5f5f5"},
+    {"code":"ME","label":"Montenegro","color":"#555","bg":"#f2f2f2"}
+  ],
+  "tabs_note": "true = visible to all visitors, false = hidden. Branch View is always visible and cannot be hidden. You (logged in via the lock button) always see every tab regardless of these settings.",
+  "tabs": {
+    "tree": false,
+    "branch": true,
+    "contact": true,
+    "help": true,
+    "version": true,
+    "validation": false,
+    "support": false,
+    "admin": false
+  },
+  "emailjs_note": "Contact form delivery via EmailJS. The public key is safe to expose.",
+  "emailjs": {
+    "service": "service_thyp14q",
+    "template": "template_8yz37jj",
+    "key": "-wyOGF4XslL4bJsXO",
+    "email": "r.aravinthan@gmail.com"
+  },
+  "support_note": "Optional donation page. Provide PayPal.Me and/or Stripe Payment Link URLs. Leave blank to hide buttons. Set tabs.support to true to show the page.",
+  "support": {
+    "paypal": "https://paypal.me/RAravinthan",
+    "stripe": "https://buy.stripe.com/cNidR22519LJ7oM8b79Ve00",
+    "message": "This tool is free to use and always will be.\n\nIf you find it useful and would like to support its continued development, any contribution is genuinely appreciated. Donations help cover running costs, maintenance, licences, and the time needed to keep improving the project.\n\nThank you for your support — it truly helps."
+  }
+}
